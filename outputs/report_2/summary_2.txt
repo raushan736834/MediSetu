@@ -1,0 +1,75 @@
+============================================================
+PATIENT-FRIENDLY MEDICAL REPORT SUMMARY
+============================================================
+
+1. WHAT THIS REPORT IS
+------------------------------------------------------------
+This is a medical laboratory report for Priya Sharma.
+It contains 7 different blood tests that check various 
+aspects of your health, including blood cells, cholesterol, 
+kidney function, and other important health markers.
+
+2. WHAT IS NORMAL
+------------------------------------------------------------
+Good news! 1 of your tests are within the normal range:
+  • T4: 5.5 μg/dL
+
+3. WHAT IS NOT NORMAL
+------------------------------------------------------------
+There are 6 tests that are outside the normal range:
+  • Female THYROID PANEL ------------- TSH: 8.5 μIU/mL
+    → This is HIGHER than normal
+    → Normal range: 0.4-4.0 μIU/mL
+
+  • T3: 0.9 ng/mL
+    → This is LOWER than normal
+    → Normal range: 1.0-2.0 ng/mL
+
+  • Free T4: 0.7 ng/dL
+    → This is LOWER than normal
+    → Normal range: 0.8-1.8 ng/dL
+
+  • COMPLETE BLOOD COUNT -------------------- Hemoglobin: 11.2 g/dL
+    → This is LOWER than normal
+    → Normal range: 12.0-16.0 g/dL
+
+  • VITAMIN LEVELS -------------- Vitamin D: 18 ng/mL
+    → This is LOWER than normal
+    → Normal range: 30-100 ng/mL
+
+  • Vitamin B12: 195 pg/mL
+    → This is LOWER than normal
+    → Normal range: 200-900 pg/mL
+
+
+4. WHAT YOU SHOULD DO NEXT
+------------------------------------------------------------
+Follow these 3 important steps:
+
+  Step 1: Schedule an appointment with your doctor
+         • Bring this report with you
+         • Do not delay - early consultation is important
+
+  Step 2: Prepare questions for your doctor
+         • Ask what these results mean for your health
+         • Discuss any symptoms you may be experiencing
+         • Ask about next steps and treatment options
+
+  Step 3: Follow your doctor's advice
+         • Your doctor may recommend lifestyle changes
+         • You may need additional tests
+         • Follow prescribed treatments carefully
+
+5. IMPORTANT SAFETY DISCLAIMER
+------------------------------------------------------------
+⚠️  This summary is for informational purposes only.
+
+• This is NOT a medical diagnosis
+• This is NOT medical advice
+• Do NOT use this to treat yourself
+• Do NOT ignore abnormal results
+
+→ ALWAYS consult with a qualified healthcare professional
+  before making any medical decisions.
+
+============================================================

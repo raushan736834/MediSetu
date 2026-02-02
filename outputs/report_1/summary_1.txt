@@ -1,0 +1,94 @@
+============================================================
+PATIENT-FRIENDLY MEDICAL REPORT SUMMARY
+============================================================
+
+1. WHAT THIS REPORT IS
+------------------------------------------------------------
+This is a medical laboratory report for Rajesh Kumar.
+It contains 14 different blood tests that check various 
+aspects of your health, including blood cells, cholesterol, 
+kidney function, and other important health markers.
+
+2. WHAT IS NORMAL
+------------------------------------------------------------
+Good news! 4 of your tests are within the normal range:
+  • MCV: 85 fL
+  • MCH: 27 pg
+  • MCHC: 32 g/dL
+  • Serum Creatinine: 1.3 mg/dL
+
+3. WHAT IS NOT NORMAL
+------------------------------------------------------------
+There are 10 tests that are outside the normal range:
+  • ------------------------------------------ Hemoglobin: 12.5 g/dL
+    → This is LOWER than normal
+    → Normal range: 13.5-17.5 g/dL
+
+  • RBC Count: 4.2 million/μL
+    → This is LOWER than normal
+    → Normal range: 4.5-5.9 million/μL
+
+  • WBC Count: 11,500 /μL
+    → This is HIGHER than normal
+    → Normal range: 4,000-11,000 /μL
+
+  • Platelet Count: 250,000 /μL
+    → This is HIGHER than normal
+    → Normal range: 150,000-450,000 /μL
+
+  • LIPID PROFILE ------------- Total Cholesterol: 245 mg/dL
+    → This is HIGHER than normal
+    → Normal range: Below 200 mg/dL
+
+  • LDL Cholesterol: 165 mg/dL
+    → This is HIGHER than normal
+    → Normal range: Below 100 mg/dL
+
+  • HDL Cholesterol: 38 mg/dL
+    → This is LOWER than normal
+    → Normal range: Above 40 mg/dL
+
+  • Triglycerides: 210 mg/dL
+    → This is HIGHER than normal
+    → Normal range: Below 150 mg/dL
+
+  • KIDNEY FUNCTION --------------- Blood Urea: 45 mg/dL
+    → This is HIGHER than normal
+    → Normal range: 7-20 mg/dL
+
+  • BLOOD SUGAR ----------- Fasting Glucose: 125 mg/dL
+    → This is HIGHER than normal
+    → Normal range: 70-100 mg/dL
+
+
+4. WHAT YOU SHOULD DO NEXT
+------------------------------------------------------------
+Follow these 3 important steps:
+
+  Step 1: Schedule an appointment with your doctor
+         • Bring this report with you
+         • Do not delay - early consultation is important
+
+  Step 2: Prepare questions for your doctor
+         • Ask what these results mean for your health
+         • Discuss any symptoms you may be experiencing
+         • Ask about next steps and treatment options
+
+  Step 3: Follow your doctor's advice
+         • Your doctor may recommend lifestyle changes
+         • You may need additional tests
+         • Follow prescribed treatments carefully
+
+5. IMPORTANT SAFETY DISCLAIMER
+------------------------------------------------------------
+⚠️  This summary is for informational purposes only.
+
+• This is NOT a medical diagnosis
+• This is NOT medical advice
+• Do NOT use this to treat yourself
+• Do NOT ignore abnormal results
+
+→ ALWAYS consult with a qualified healthcare professional
+  before making any medical decisions.
+
+============================================================

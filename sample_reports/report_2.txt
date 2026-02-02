@@ -1,0 +1,33 @@
+THYROID FUNCTION TEST REPORT
+
+Lab Name: QuickCare Labs
+Report Date: 18/O1/2O26
+
+PATIENT INFORMATION
+-------------------
+Patient Name: Priya Sharma
+Age: 32 years
+Gender: Female
+
+THYROID PANEL
+-------------
+TSH:                  8.5 μIU/mL       (Normal Range: 0.4-4.0 μIU/mL)
+T3:                   O.9 ng/mL        (Normal Range: 1.0-2.0 ng/mL)
+T4:                   5.5 μg/dL        (Normal Range: 5.0-12.0 μg/dL)
+Free T4:              O.7 ng/dL        (Normal Range: 0.8-1.8 ng/dL)
+
+COMPLETE BLOOD COUNT
+--------------------
+Hemoglobin:           11.2 g/dI        (Normal Range: 12.0-16.0 g/dL)
+WBC Count:            7,8OO /μL        (Normal Range: 4,000-11,000 /μL)
+Platelet Count:       28O,OOO /μL      (Normal Range: 150,000-450,000 /μL)
+
+VITAMIN LEVELS
+--------------
+Vitamin D:            l8 ng/mL         (Normal Range: 30-100 ng/mL)
+Vitamin B12:          l95 pg/mL        (Normal Range: 200-900 pg/mL)
+
+---
+End of Report
+Lab Director: Dr. Mehta
+Contact: +91-9123456789

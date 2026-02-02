@@ -1,0 +1,109 @@
+{
+  "report_id": "report_2",
+  "patient_info": {
+    "name": "Priya Sharma",
+    "age": "32",
+    "gender": "Female"
+  },
+  "report_metadata": {
+    "report_type": "CBC (Complete Blood Count) + Thyroid Panel",
+    "date": "18/01/2026",
+    "lab_name": "QuickCare Labs"
+  },
+  "test_values": [
+    {
+      "test_name": "Female THYROID PANEL ------------- TSH",
+      "value": "8.5",
+      "unit": "μIU/mL",
+      "normal_range": "0.4-4.0 μIU/mL",
+      "flag": "HIGH"
+    },
+    {
+      "test_name": "T3",
+      "value": "0.9",
+      "unit": "ng/mL",
+      "normal_range": "1.0-2.0 ng/mL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "T4",
+      "value": "5.5",
+      "unit": "μg/dL",
+      "normal_range": "5.0-12.0 μg/dL",
+      "flag": "NORMAL"
+    },
+    {
+      "test_name": "Free T4",
+      "value": "0.7",
+      "unit": "ng/dL",
+      "normal_range": "0.8-1.8 ng/dL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "COMPLETE BLOOD COUNT -------------------- Hemoglobin",
+      "value": "11.2",
+      "unit": "g/dL",
+      "normal_range": "12.0-16.0 g/dL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "VITAMIN LEVELS -------------- Vitamin D",
+      "value": "18",
+      "unit": "ng/mL",
+      "normal_range": "30-100 ng/mL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "Vitamin B12",
+      "value": "195",
+      "unit": "pg/mL",
+      "normal_range": "200-900 pg/mL",
+      "flag": "LOW"
+    }
+  ],
+  "abnormal_findings": [
+    {
+      "test_name": "Female THYROID PANEL ------------- TSH",
+      "value": "8.5",
+      "unit": "μIU/mL",
+      "normal_range": "0.4-4.0 μIU/mL",
+      "flag": "HIGH"
+    },
+    {
+      "test_name": "T3",
+      "value": "0.9",
+      "unit": "ng/mL",
+      "normal_range": "1.0-2.0 ng/mL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "Free T4",
+      "value": "0.7",
+      "unit": "ng/dL",
+      "normal_range": "0.8-1.8 ng/dL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "COMPLETE BLOOD COUNT -------------------- Hemoglobin",
+      "value": "11.2",
+      "unit": "g/dL",
+      "normal_range": "12.0-16.0 g/dL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "VITAMIN LEVELS -------------- Vitamin D",
+      "value": "18",
+      "unit": "ng/mL",
+      "normal_range": "30-100 ng/mL",
+      "flag": "LOW"
+    },
+    {
+      "test_name": "Vitamin B12",
+      "value": "195",
+      "unit": "pg/mL",
+      "normal_range": "200-900 pg/mL",
+      "flag": "LOW"
+    }
+  ],
+  "confidence_score": 1.0
+}
