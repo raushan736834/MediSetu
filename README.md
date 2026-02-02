@@ -359,20 +359,7 @@ elif "new_test" in test_name:
 - ✅ Test thoroughly
 - ✅ Document assumptions
 
-## 📝 License & Usage
-
-This project is designed for educational and demonstration purposes as part of the Medisetu AI Intern assignment.
 
 **Medical Disclaimer:** This tool is NOT intended for actual medical diagnosis or treatment. Always consult qualified healthcare professionals.
 
-## 🙋 Support
-
-For questions or issues:
-1. Check sample reports for format examples
-2. Review code comments in `src/` modules
-3. Validate JSON schema compliance
-4. Check console output for error messages
-
 ---
-
-**Built with safety and reliability as top priorities** 🏥✨
